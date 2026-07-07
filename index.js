@@ -5,7 +5,7 @@
 import express from 'express';
 import 'dotenv/config';
 const app = express();
-const port = 4000;
+//const port = 4000;
 // fdfd
 app.get('/', (req, res) => {
   res.send('Got a GET requests');
